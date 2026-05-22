@@ -10,8 +10,8 @@ module.exports = {
           200: '#888883',
         }
       },
-      fontfamily: {
-        body: ['Nunito']
+      fontFamily: {
+        body: ['Nunito', 'sans-serif']
       }
     },
   },
